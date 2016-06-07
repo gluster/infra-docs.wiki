@@ -1,0 +1,1 @@
+# Explain our Gerrit server and where it's hosted. Explain plugins and any quirks.
