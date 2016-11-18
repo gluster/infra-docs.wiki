@@ -1,12 +1,12 @@
 We need to upgrade our Gerrit server. It runs on Centos 5. Here's a rough plan of what we plan to do about it
 
-## Use a standalone PostgreSQL instance
+## Use a separate PostgreSQL instance
 * **Risk**: Low
 * **Planned Automation**: PostgreSQL ansible role.
 * **Date**: Nov 19
 * Setup PostgreSQL on Centos 7 and use a DB on that instance for Gerrit.
 
-## Create a new VM with Centos 7 
+## Move to a new VM with Centos 7 
 * **Risk**: Medium
 * **Planned automation**: Gerrit config in Ansible, Apache config in Ansible.
 * **Date**: Dec 3
@@ -15,9 +15,15 @@ We need to upgrade our Gerrit server. It runs on Centos 5. Here's a rough plan o
 * Once the staging VM is ready, do a quick rsync for /git directory and any config changes
 * Switch out the IP address so we're up and running quickly.
 
-## Create a new VM for staging
+## Upgrade Staging with latest Gerrit version
 * **Risk**: Medium
 * **Planned Automation**: Gerrit install and setup, python-bugzilla configuration
 * **Date**: Dec 17
 * Once we've on Centos 7, create a new VM to use as staging.
 * This time upgrade the Gerrit version and make it available for testing for 6 weeks.
+
+## Upgrade Gerrit version
+* **Risk**: Medium
+* **Planned Automation**
+* **Date**: Dec 17
+* Once testing is complete, upgrade the Gerrit version in production.
