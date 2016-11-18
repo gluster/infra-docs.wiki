@@ -25,5 +25,5 @@ We need to upgrade our Gerrit server. It runs on Centos 5. Here's a rough plan o
 ## Upgrade Gerrit version
 * **Risk**: Medium
 * **Planned Automation**
-* **Date**: Dec 17
+* **Date**: Jan 28
 * Once testing is complete, upgrade the Gerrit version in production.
