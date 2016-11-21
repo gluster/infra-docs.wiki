@@ -9,7 +9,7 @@ We need to upgrade our Gerrit server. It runs on Centos 5. Here's a rough plan o
 ## Move to a new VM with Centos 7 
 * **Risk**: Medium
 * **Planned automation**: Gerrit config in Ansible, Apache config in Ansible.
-* **Date**: Dec 3
+* **Date**: Dec 17
 * Create a new VM with Centos 7. Get a staging site working on Centos 7.
 * We need to test replication onto an external server with the right keys to confirm they all work.
 * Once the staging VM is ready, do a quick rsync for /git directory and any config changes
