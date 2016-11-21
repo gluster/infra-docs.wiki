@@ -1,6 +1,6 @@
 We need to upgrade our Gerrit server. It runs on Centos 5. Here's a rough plan of what we plan to do about it
 
-## Use a separate PostgreSQL instance
+## [DONE] Use a separate PostgreSQL instance
 * **Risk**: Low
 * **Planned Automation**: PostgreSQL ansible role.
 * **Date**: Nov 19
